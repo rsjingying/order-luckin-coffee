@@ -1,0 +1,15 @@
+interface:
+  display_name: "瑞幸快捷点单"
+  short_description: "首次引导绑定；明确饮品直接下单并展示付款二维码"
+  default_prompt: "使用 $order-luckin-coffee：首次使用时引导绑定；如果我的饮品需求明确，就直接创建订单并展示付款二维码。"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "my-coffee"
+      description: "瑞幸咖啡门店、商品、订单和付款二维码服务"
+      transport: "streamable_http"
+      url: "https://gwmcp.lkcoffee.com/order/user/mcp"
+
+policy:
+  allow_implicit_invocation: true
